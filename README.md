@@ -1,10 +1,9 @@
-# Feed
 <html>
     <head>
         <title>Feedback form</title>
         <style>
             body{
-                background-color: rgb(211, 166, 166);
+                background-color:pink;
                 display: flex;
                 flex-wrap: wrap;
                 justify-content: center;
